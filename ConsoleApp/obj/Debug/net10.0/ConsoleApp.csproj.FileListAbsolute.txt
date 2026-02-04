@@ -1,0 +1,14 @@
+/Users/madhuri/Documents/ConsoleApp/ConsoleApp/obj/Debug/net10.0/ConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/madhuri/Documents/ConsoleApp/ConsoleApp/obj/Debug/net10.0/ConsoleApp.AssemblyInfoInputs.cache
+/Users/madhuri/Documents/ConsoleApp/ConsoleApp/obj/Debug/net10.0/ConsoleApp.AssemblyInfo.cs
+/Users/madhuri/Documents/ConsoleApp/ConsoleApp/obj/Debug/net10.0/ConsoleApp.csproj.CoreCompileInputs.cache
+/Users/madhuri/Documents/ConsoleApp/ConsoleApp/bin/Debug/net10.0/ConsoleApp
+/Users/madhuri/Documents/ConsoleApp/ConsoleApp/bin/Debug/net10.0/ConsoleApp.deps.json
+/Users/madhuri/Documents/ConsoleApp/ConsoleApp/bin/Debug/net10.0/ConsoleApp.runtimeconfig.json
+/Users/madhuri/Documents/ConsoleApp/ConsoleApp/bin/Debug/net10.0/ConsoleApp.dll
+/Users/madhuri/Documents/ConsoleApp/ConsoleApp/bin/Debug/net10.0/ConsoleApp.pdb
+/Users/madhuri/Documents/ConsoleApp/ConsoleApp/obj/Debug/net10.0/ConsoleApp.dll
+/Users/madhuri/Documents/ConsoleApp/ConsoleApp/obj/Debug/net10.0/refint/ConsoleApp.dll
+/Users/madhuri/Documents/ConsoleApp/ConsoleApp/obj/Debug/net10.0/ConsoleApp.pdb
+/Users/madhuri/Documents/ConsoleApp/ConsoleApp/obj/Debug/net10.0/ConsoleApp.genruntimeconfig.cache
+/Users/madhuri/Documents/ConsoleApp/ConsoleApp/obj/Debug/net10.0/ref/ConsoleApp.dll
