@@ -1,5 +1,9 @@
 // Create a builder for the web application
 using SampleApp.Api.Services;
+using SampleApp.Api.Data;
+using Microsoft.EntityFrameworkCore;
+using SampleApp.Api.Repositories;
+using SampleApp.Api.Models;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -13,6 +17,16 @@ builder.Services.AddSwaggerGen();
 
 // add services for dependency injection
 builder.Services.AddScoped<ICustomerService, CustomerService>();
+builder.Services.AddScoped<ICustomerServiceDB, CustomerDBService>();
+
+// add repositories for dependency injection
+builder.Services.AddScoped<ICustomerDBRepository, CustomerDBRepository>();
+
+builder.Services.AddDbContext<ApplicationDbContext>(
+    options  => options.UseNpgsql(
+        builder.Configuration.GetConnectionString("DefaultConnection")
+        )
+);
 
 // Build the web application
 var app = builder.Build();

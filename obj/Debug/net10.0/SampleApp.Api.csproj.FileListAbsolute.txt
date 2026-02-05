@@ -34,3 +34,9 @@
 /Users/madhuri/Documents/SampleApp.Api/bin/Debug/net10.0/Swashbuckle.AspNetCore.Swagger.dll
 /Users/madhuri/Documents/SampleApp.Api/bin/Debug/net10.0/Swashbuckle.AspNetCore.SwaggerGen.dll
 /Users/madhuri/Documents/SampleApp.Api/bin/Debug/net10.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/Users/madhuri/Documents/SampleApp.Api/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.dll
+/Users/madhuri/Documents/SampleApp.Api/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/Users/madhuri/Documents/SampleApp.Api/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Relational.dll
+/Users/madhuri/Documents/SampleApp.Api/bin/Debug/net10.0/Npgsql.dll
+/Users/madhuri/Documents/SampleApp.Api/bin/Debug/net10.0/Npgsql.EntityFrameworkCore.PostgreSQL.dll
+/Users/madhuri/Documents/SampleApp.Api/obj/Debug/net10.0/SampleApp.Api.sourcelink.json
